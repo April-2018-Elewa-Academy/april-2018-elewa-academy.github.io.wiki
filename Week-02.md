@@ -1,4 +1,4 @@
-# Week 2:  9/4 - 13/4
+### 9/4 - 13/4
 
 This week's main objective is learning how to plan and organize your development process:
 * User Stories

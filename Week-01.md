@@ -12,10 +12,8 @@ This week's main objective is getting to know each other, learn to organize and 
 ___
 
 ## **Project Completion Goals**  
-* [7+ Codewar Repos](https://elewa-academy.github.io/Fundamentals/04-codewars-gallery/)
-* [5+ TDD Repos](https://elewa-academy.github.io/Fundamentals/05-tdd-katas/)
-* [CleanCalc](https://elewa-academy.github.io/Fundamentals/06-clean-calc/) 
-* [Code Specs & Refactoring](https://elewa-academy.github.io/Fundamentals/07-code-specs-refactoring/) - Weekend project
+* 7+ Codewar Repos
+* 7+ (De)bug-off pull requests
 * Publish your first [Weekly Notes](https://elewa-academy.github.io/Fundamentals/00-motivation-studying/)
 
 ___

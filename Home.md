@@ -2,3 +2,8 @@ We'll use this wiki to keep track of daily projects, sessions, and code alongs.
 
 
 This home page is your place to leave notes or make plans together
+
+
+===
+
+Put your portfolios here so you can keep up to date with each other

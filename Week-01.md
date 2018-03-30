@@ -1,4 +1,4 @@
-# Week 1:  2/4 - 8/4
+### 2/4 - 8/4
 
 This week's main objective is getting to know each other, learn to organize and present our work, and become comfortable using code to solve isolated problems:
 * Using Git/Hub

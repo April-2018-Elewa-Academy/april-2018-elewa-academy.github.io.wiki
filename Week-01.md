@@ -4,7 +4,7 @@ __Monday:__
 
 __Tuesday:__
 
-* setup quizes in notes gitbook
+* setup quizes in study journal
 
 __Wednesday:__
 

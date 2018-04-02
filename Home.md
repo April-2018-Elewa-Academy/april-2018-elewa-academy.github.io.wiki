@@ -9,5 +9,5 @@ This home page is your place to leave notes or make plans together
 Put your portfolios here so you can keep up to date with each other
 
 https://elewa-student.github.io <br>
-https://marianacaselladossantos.github.io 
+https://marianacaselladossantos.github.io <br>
 https://jakeduke.github.io/

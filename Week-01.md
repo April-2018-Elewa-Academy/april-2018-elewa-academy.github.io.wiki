@@ -9,6 +9,7 @@ __Tuesday:__
 * lunch @ kbc startit
 
 __Wednesday:__
+* discuss each point of the programmer's oath
 * add to your portfolios
   * study journal
   * [programmer's oath](https://elewa-academy.github.io/Fundamentals/01-coding-is-not-about-code/)

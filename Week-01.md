@@ -3,7 +3,9 @@
 __Monday:__
 
 __Tuesday:__
-* setup quizes in study journal
+* study journal code along
+  * refactor from days to projects
+  * get quizzes working
 * lunch @ kbc startit
 
 __Wednesday:__

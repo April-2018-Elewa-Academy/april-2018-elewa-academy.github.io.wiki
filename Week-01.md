@@ -9,6 +9,9 @@ __Tuesday:__
 * lunch @ kbc startit
 
 __Wednesday:__
+* add to your portfolios
+  * study journal
+  * programmer's oath
 * [Hyperion](http://hyperion.be/) visits us
 * [meetup @ digityser](https://www.eventbrite.co.uk/e/javascript-open-bootcamp-tickets-44723878324)
 

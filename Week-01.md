@@ -11,7 +11,7 @@ __Tuesday:__
 __Wednesday:__
 * add to your portfolios
   * study journal
-  * programmer's oath
+  * [programmer's oath](https://elewa-academy.github.io/Fundamentals/01-coding-is-not-about-code/)
 * [Hyperion](http://hyperion.be/) visits us
 * [meetup @ digityser](https://www.eventbrite.co.uk/e/javascript-open-bootcamp-tickets-44723878324)
 

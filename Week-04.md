@@ -7,6 +7,7 @@ __Tuesday:__
 __Wednesday:__
 
 __Thursday:__
+* tedx in leuvain _le neuve_
 
 __Friday:__
 

@@ -18,7 +18,9 @@ __Wednesday:__
 * [meetup @ digityser](https://www.eventbrite.co.uk/e/javascript-open-bootcamp-tickets-44723878324)
 
 __Thursday:__
-* 9am: optional neo4j workshop at digityser
+* 2 pull request rounds
+  * evan will have a diagram
+  * and better instructions
 
 __Friday:__
 

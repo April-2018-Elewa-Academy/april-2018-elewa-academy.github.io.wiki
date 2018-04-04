@@ -21,6 +21,9 @@ __Thursday:__
 * 2 pull request rounds
   * evan will have a diagram
   * and better instructions
+* finish code-review repository
+* learn mobirise
+* do a code wars together
 
 __Friday:__
 

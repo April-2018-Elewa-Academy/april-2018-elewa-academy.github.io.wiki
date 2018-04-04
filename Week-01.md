@@ -10,7 +10,7 @@ __Tuesday:__
 
 __Wednesday:__
 * discuss each point of the programmer's oath
-* vis graph-based note taking
+* [vis graph-based note taking](https://github.com/jankeLearning/preview/tree/master/book_source)
 * add to your portfolios
   * study journal
   * [programmer's oath](https://elewa-academy.github.io/Fundamentals/01-coding-is-not-about-code/)

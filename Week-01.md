@@ -31,3 +31,4 @@ __Friday:__
 * work some solution processes together
 
 __Weekend:__
+* completely finish at least one code wars repo for monday's code review

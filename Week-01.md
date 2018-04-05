@@ -26,5 +26,8 @@ __Thursday:__
 * do a code wars together
 
 __Friday:__
+* finish code review template 
+* do a round of pull request Q/A
+* work some solution processes together
 
 __Weekend:__

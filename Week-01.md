@@ -30,6 +30,7 @@ __Friday:__
 * do a round of pull request Q/A
 * work some solution processes together
   * [Isogram "solution"](https://gist.github.com/colevandersWands/e82f31b746e37a4980da5dd3ca77a280)
+  * [broken string reverser](https://gist.github.com/colevandersWands/5742bca89a22350d9ad74b5222c96d5b)
 
 __Weekend:__
 * completely finish at least one code wars repo for monday's code review

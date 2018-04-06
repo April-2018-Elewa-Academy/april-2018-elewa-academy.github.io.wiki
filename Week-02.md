@@ -2,6 +2,7 @@
 
 __Monday:__
 * code review code war repos
+* start (De)bug-off
 
 __Tuesday:__
 

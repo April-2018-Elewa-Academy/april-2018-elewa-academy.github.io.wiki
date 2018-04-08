@@ -6,9 +6,13 @@ __Monday:__
 
 * Questions Mariana:
  1) Why this construction   
-while (j>(string.length-1) / 2)  
+___while (j>(string.length-1) / 2)______  
 generates 1000+ extra steps and causes the code not to execute in Kata and in Pythin Tutor, while this one does not?  
-while (j<(string.length-1) / 2)  
+__while (j<(string.length-1) / 2)_____  
+  
+ 2) Use of const (as a sort of 'function'?)  
+  
+3) test cases in template still not working
 
 __Tuesday:__
 

@@ -1,6 +1,7 @@
 ### 16/4 - 20/4
 
 __Monday:__
+Mariana - I will be absent from class this Monday due to doctors appointment in Gent.
 
 __Tuesday:__
 

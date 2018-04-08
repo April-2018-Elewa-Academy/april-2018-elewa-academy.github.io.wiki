@@ -5,7 +5,7 @@ __Monday:__
 * start (De)bug-off
 
 * Questions Mariana:
- * Why this construction 
+ 1) Why this construction 
 while (j>(string.length-1) / 2)
 generates 1000+ extra steps and causes the code not to execute in Kata and in Pythin Tutor, while this one does not?
 while (j<(string.length-1) / 2)

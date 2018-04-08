@@ -1,6 +1,7 @@
 ### 9/4 - 13/4
 
 __Monday:__
+* Study Journal check-up
 * code review code war repos
 * start (De)bug-off
 

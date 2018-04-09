@@ -3,6 +3,7 @@
 __Monday:__
 * Study Journal check-up
 * start (De)bug-off
+* [Binary Addition Demo](https://github.com/colevandersWands/binary-addition) 
 * Questions Mariana:
  1) Why this construction   
     * ___while (j>(string.length-1) / 2)______  

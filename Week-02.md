@@ -2,7 +2,6 @@
 
 __Monday:__
 * Study Journal check-up
-* code review code war repos
 * start (De)bug-off
 * Questions Mariana:
  1) Why this construction   
@@ -15,6 +14,7 @@ __Monday:__
 __Tuesday:__
 
 __Wednesday:__
+* code review code war repos
 
 __Thursday:__
 

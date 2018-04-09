@@ -1,7 +1,6 @@
 ### 9/4 - 13/4
 
 __Monday:__
-* Study Journal check-up
 * start (De)bug-off
 * [Binary Addition Demo](https://github.com/colevandersWands/binary-addition) 
 * Questions Mariana:

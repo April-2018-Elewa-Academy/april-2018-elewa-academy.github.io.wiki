@@ -1,8 +1,8 @@
 ### 9/4 - 13/4
 
 __Monday:__
-* start (De)bug-off
 * [Binary Addition Demo](https://github.com/colevandersWands/binary-addition) 
+* turn code war solutions into debug entries
 * Questions Mariana:
  1) Why this construction   
     * ___while (j>(string.length-1) / 2)______  

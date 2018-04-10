@@ -11,8 +11,9 @@ __Monday:__
 2) Use of const (as a sort of 'function'?)  
 3) test cases in template still not working
 
-__Tuesday:__
-https://gist.github.com/JakeDuke/50dc0f92f214ee4c52c8820a2596f5e4
+__Tuesday:__  
+* jake's https://gist.github.com/JakeDuke/50dc0f92f214ee4c52c8820a2596f5e4
+* prettier https://gist.github.com/colevandersWands/b361f6a7695188e54eb6651ec8741cbb
 
 __Wednesday:__
 * code review code war repos

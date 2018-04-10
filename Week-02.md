@@ -13,6 +13,7 @@ __Monday:__
 
 __Tuesday:__
 https://gist.github.com/JakeDuke/50dc0f92f214ee4c52c8820a2596f5e4
+
 __Wednesday:__
 * code review code war repos
 

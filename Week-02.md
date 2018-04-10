@@ -22,5 +22,6 @@ __Wednesday:__
 __Thursday:__
 
 __Friday:__
+* normal class is full, meet in the lobby
 
 __Weekend:__

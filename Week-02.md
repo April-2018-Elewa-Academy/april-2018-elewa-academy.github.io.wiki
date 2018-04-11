@@ -25,6 +25,22 @@ __Wednesday:__
 __Thursday:__
 * [dots & brackets](https://gist.github.com/colevandersWands/69ac68ffd4c8b2da53a8297f2937d74c)
 
+```js
+var person = {
+  name: 'John', 
+  lastName: 'Smith', 
+  age: 32,
+  key: 0
+};
+
+for (let key in person){
+  console.log(person[key]);
+  console.log(key)
+  console.log(person.key)
+  console.log("--------")
+}
+```
+
 __Friday:__
 * normal class is full, meet in the lobby
 

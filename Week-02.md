@@ -23,6 +23,7 @@ __Wednesday:__
   * [solution](https://gist.github.com/colevandersWands/779357671a55b1281738b44a764f9d62)
 
 __Thursday:__
+* [dots & brackets](https://gist.github.com/colevandersWands/69ac68ffd4c8b2da53a8297f2937d74c)
 
 __Friday:__
 * normal class is full, meet in the lobby

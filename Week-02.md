@@ -18,7 +18,7 @@ __Tuesday:__
 
 __Wednesday:__
 * code review code war repos
-Challenge from 10_04_2018 : <script src="https://gist.github.com/1n3ffbl3/ab48fb293d5943d44ba90780e9d50cf8.js"></script>
+Challenge from 10_04_2018 Marta : https://gist.github.com/1n3ffbl3/ab48fb293d5943d44ba90780e9d50cf8.js
 
 __Thursday:__
 

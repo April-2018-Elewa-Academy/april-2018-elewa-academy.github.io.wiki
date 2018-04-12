@@ -40,7 +40,7 @@ for (let key in person){
   console.log("--------")
 }
 ```
-*Challenge from codewars HigherOrder https://gist.github.com/1n3ffbl3/d094a92840ae8db1b839ddc186291761
+*[Challenge from codewars.com: HigherOrder] (https://gist.github.com/1n3ffbl3/d094a92840ae8db1b839ddc186291761)
 
 __Friday:__
 * pull request practice

@@ -42,6 +42,9 @@ for (let key in person){
 ```
 
 __Friday:__
-* normal class is full, meet in the lobby
+* pull request practice
+* more objects
+* start cleancalc
 
 __Weekend:__
+* finish cleancalc

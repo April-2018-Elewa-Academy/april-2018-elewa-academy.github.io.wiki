@@ -42,6 +42,7 @@ for (let key in person){
 ```
 * [Challenge from codewars.com: HigherOrder](https://gist.github.com/1n3ffbl3/d094a92840ae8db1b839ddc186291761)
 * [execution vs definition](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)
+* Question from Mariana: what's a better way to iterate through an object to check its values? [see my solution in this gist](https://gist.github.com/Mariana88/30d7887720e7acf390fa2dd08587e9b7)
 
 __Friday:__
 * pull request practice

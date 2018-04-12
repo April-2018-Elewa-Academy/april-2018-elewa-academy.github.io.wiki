@@ -19,7 +19,7 @@ __Tuesday:__
 __Wednesday:__
 * code review code war repos
 * marta 
-  * [Challenge from 10_04_2018 Marta](https://gist.github.com/1n3ffbl3/ab48fb293d5943d44ba90780e9d50cf8)
+  * Challenge from 10_04_2018 Marta :https://gist.github.com/1n3ffbl3/ab48fb293d5943d44ba90780e9d50cf8
   * [solution](https://gist.github.com/colevandersWands/779357671a55b1281738b44a764f9d62)
 
 __Thursday:__
@@ -41,6 +41,7 @@ for (let key in person){
 }
 ```
 * [Challenge from codewars.com: HigherOrder](https://gist.github.com/1n3ffbl3/d094a92840ae8db1b839ddc186291761)
+* [execution vs definition](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)
 
 __Friday:__
 * pull request practice

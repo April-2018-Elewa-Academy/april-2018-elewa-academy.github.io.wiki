@@ -52,6 +52,8 @@ __Friday:__
 * champions league
   * [codewars link](https://www.codewars.com/kata/find-how-many-times-did-a-team-from-a-given-country-win-the-champions-league/javascript)
   * [gist](https://gist.github.com/colevandersWands/2aca25be65b561a95b1303f5a206b7ff)
+* [gas station](https://gist.github.com/colevandersWands/d186d4fb75d3c931ff87db82de028d59)
+* reading with replacing words (the=cat, ...)
 
 __Weekend:__
 * finish cleancalc

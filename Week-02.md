@@ -47,7 +47,7 @@ for (let key in person){
 __Friday:__
 * pull request practice
 * more objects
-* start cleancalc
+* [oop single objects](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/programming-and-paradigms/02-oop-single-objects.md)
 
 __Weekend:__
 * finish cleancalc

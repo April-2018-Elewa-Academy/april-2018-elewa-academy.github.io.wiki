@@ -48,6 +48,7 @@ __Friday:__
 * pull request practice
 * more objects
 * [oop single objects](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/programming-and-paradigms/02-oop-single-objects.md)
+* [jane & john](https://gist.github.com/colevandersWands/ee9826e3ad91bd8d0e344eb110597511)
 
 __Weekend:__
 * finish cleancalc

@@ -54,6 +54,7 @@ __Friday:__
   * [gist](https://gist.github.com/colevandersWands/2aca25be65b561a95b1303f5a206b7ff)
 * [gas station](https://gist.github.com/colevandersWands/d186d4fb75d3c931ff87db82de028d59)
 * reading with replacing words (the=cat, ...)
+* [disemvowl trolls](https://gist.github.com/colevandersWands/148aa753fc2a87a8dd29f7ca15134cf1)
 
 __Weekend:__
 * finish cleancalc

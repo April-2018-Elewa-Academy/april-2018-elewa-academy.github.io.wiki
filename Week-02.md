@@ -49,7 +49,9 @@ __Friday:__
 * more objects
 * [oop single objects](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/programming-and-paradigms/02-oop-single-objects.md)
 * [jane & john](https://gist.github.com/colevandersWands/ee9826e3ad91bd8d0e344eb110597511)
-* [champions league](https://www.codewars.com/kata/find-how-many-times-did-a-team-from-a-given-country-win-the-champions-league/javascript)
+* champions league
+  * [codewars link](https://www.codewars.com/kata/find-how-many-times-did-a-team-from-a-given-country-win-the-champions-league/javascript)
+  * [gist](https://gist.github.com/colevandersWands/2aca25be65b561a95b1303f5a206b7ff)
 
 __Weekend:__
 * finish cleancalc

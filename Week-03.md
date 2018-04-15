@@ -3,6 +3,7 @@
 __Monday:__
 * Mariana - I will be absent from class this Monday due to doctors appointment in Gent.
 * swap cleancalc objects
+  * [3 layer example](https://gist.github.com/colevandersWands/313a2776b3c5c575e7dbe7f785ed1eca)
 * study [lodash](https://github.com/lodash/lodash)
   * [isArrayLikeObject](https://github.com/lodash/lodash/blob/master/isArrayLikeObject.js)
   * [filterObject](https://github.com/lodash/lodash/blob/master/filterObject.js)

@@ -58,3 +58,4 @@ __Friday:__
 
 __Weekend:__
 * finish cleancalc
+* [3 layer example](https://gist.github.com/colevandersWands/313a2776b3c5c575e7dbe7f785ed1eca)

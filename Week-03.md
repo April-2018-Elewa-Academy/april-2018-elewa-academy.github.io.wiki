@@ -10,6 +10,7 @@ __Monday:__
   * [mapObject](https://github.com/lodash/lodash/blob/master/mapObject.js)
 
 __Tuesday:__
+* Assessing progress
 
 __Wednesday:__
 

@@ -8,6 +8,7 @@ __Monday:__
   * [isArrayLikeObject](https://github.com/lodash/lodash/blob/master/isArrayLikeObject.js)
   * [filterObject](https://github.com/lodash/lodash/blob/master/filterObject.js)
   * [mapObject](https://github.com/lodash/lodash/blob/master/mapObject.js)
+  * https://gist.github.com/JakeDuke/070e4abf6a5437b0ec70ce34ebddf54a
 
 __Tuesday:__
 * Assessing progress

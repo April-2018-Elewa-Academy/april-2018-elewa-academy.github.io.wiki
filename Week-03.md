@@ -9,6 +9,7 @@ __Monday:__
   * [filterObject](https://github.com/lodash/lodash/blob/master/filterObject.js)
   * [mapObject](https://github.com/lodash/lodash/blob/master/mapObject.js)
   * https://gist.github.com/JakeDuke/070e4abf6a5437b0ec70ce34ebddf54a
+* [Cleancalc gist](https://gist.github.com/colevandersWands/3e34dd6587c3639b17de9d46041f0096)
 
 __Tuesday:__
 * Assessing progress

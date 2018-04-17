@@ -16,6 +16,7 @@ __Monday:__
 __Tuesday:__
 * Assessing progress
 * https://gist.github.com/JakeDuke/bd1a4956d315bc2b4aada5ffb03c8705
+
 __Wednesday:__
 
 __Thursday:__

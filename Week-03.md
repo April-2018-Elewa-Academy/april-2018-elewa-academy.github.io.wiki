@@ -8,9 +8,9 @@ __Monday:__
   * [isArrayLikeObject](https://github.com/lodash/lodash/blob/master/isArrayLikeObject.js)
   * [filterObject](https://github.com/lodash/lodash/blob/master/filterObject.js)
   * [mapObject](https://github.com/lodash/lodash/blob/master/mapObject.js)
-  * https://gist.github.com/JakeDuke/070e4abf6a5437b0ec70ce34ebddf54a
+* [jake calc](https://gist.github.com/JakeDuke/070e4abf6a5437b0ec70ce34ebddf54a)
 * [Cleancalc gist](https://gist.github.com/colevandersWands/3e34dd6587c3639b17de9d46041f0096)
-* [Chris Cleancalc] (https://gist.github.com/christian1006/340aa4fac0c3bd13e75accee2d0d68e3)
+* [Chris Cleancalc](https://gist.github.com/christian1006/340aa4fac0c3bd13e75accee2d0d68e3)
 * [context gist](https://gist.github.com/colevandersWands/cc8097b59102042a878bdc9b6df89012)
 
 __Tuesday:__

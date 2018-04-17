@@ -16,8 +16,9 @@ __Monday:__
 __Tuesday:__
 * Assessing progress
 * [jake app object](https://gist.github.com/JakeDuke/bd1a4956d315bc2b4aada5ffb03c8705)
-* [component-based 3-layer example](https://gist.github.com/colevandersWands/313a2776b3c5c575e7dbe7f785ed1eca)
   * [evan's fork](https://gist.github.com/colevandersWands/1e06ae259f7f8c7eed5500e70d1713a7)
+* [component-based 3-layer example](https://gist.github.com/colevandersWands/313a2776b3c5c575e7dbe7f785ed1eca)
+
 __Wednesday:__
 
 __Thursday:__

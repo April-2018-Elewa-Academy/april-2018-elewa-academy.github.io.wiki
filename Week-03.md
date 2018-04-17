@@ -20,6 +20,7 @@ __Tuesday:__
 * [component-based 3-layer example](https://gist.github.com/colevandersWands/313a2776b3c5c575e7dbe7f785ed1eca)
 
 __Wednesday:__
+* a complete Solution Design repository
 
 __Thursday:__
 

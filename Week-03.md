@@ -21,6 +21,7 @@ __Tuesday:__
 
 __Wednesday:__
 * a complete Solution Design repository
+  * [Simple Elevator](https://github.com/elewa-student/simple-elevator)
 
 __Thursday:__
 

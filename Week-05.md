@@ -1,6 +1,7 @@
 ### 30/4 - 4/5
 
 __Monday:__
+* Rafal has our last hour
 
 __Tuesday:__
 

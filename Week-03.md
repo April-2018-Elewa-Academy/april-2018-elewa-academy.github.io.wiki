@@ -29,7 +29,7 @@ __Thursday:__
   * liveserver
 * finish simple elevator
   * step-through recap
-    * hoisting & [function declaration](https://www.davidbcalhoun.com/2011/different-ways-of-defining-functions-in-javascript-this-is-madness/)
+    * [hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting) & [function declaration](https://www.davidbcalhoun.com/2011/different-ways-of-defining-functions-in-javascript-this-is-madness/)
     * [hoisting & variable gist](https://gist.github.com/colevandersWands/708c018d46f14a11ce62a55d4d915a47)
   * Finish process for function
   * Build object

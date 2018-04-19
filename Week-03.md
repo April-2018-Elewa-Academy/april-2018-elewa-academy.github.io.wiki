@@ -34,8 +34,10 @@ __Thursday:__
     * [string number math coersion](https://gist.github.com/colevandersWands/2c2fa9976f9d8bc625757eadeb5ab1e8)
   * Finish process for function
   * Build object
+* pick apart tinytest
 * [Code, Spec, Refactor](https://elewa-academy.github.io/Fundamentals/09-code-specs-refactoring/)
-* [apptweak](https://www.apptweak.com)
+
+[apptweak](https://www.apptweak.com)
 
 __Friday:__
 

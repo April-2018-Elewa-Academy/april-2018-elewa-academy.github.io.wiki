@@ -34,6 +34,7 @@ __Thursday:__
     * [string number math coersion](https://gist.github.com/colevandersWands/2c2fa9976f9d8bc625757eadeb5ab1e8)
   * Finish process for function
   * Build object
+    * [pure functions & objects](https://www.sitepoint.com/functional-programming-pure-functions/)
 * pick apart tinytest
 * [Code, Spec, Refactor](https://elewa-academy.github.io/Fundamentals/09-code-specs-refactoring/)
 

@@ -24,9 +24,12 @@ __Wednesday:__
   * [Simple Elevator](https://github.com/elewa-student/simple-elevator)
 
 __Thursday:__
-* hackbelgium
-* liveserver
+* Announcements
+  * hackbelgium
+  * liveserver
 * finish simple elevator
+  * Finish process for function
+  * Build object
 * [Code, Spec, Refactor](https://elewa-academy.github.io/Fundamentals/09-code-specs-refactoring/)
 
 

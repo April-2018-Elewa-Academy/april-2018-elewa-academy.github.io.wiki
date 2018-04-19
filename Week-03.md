@@ -46,7 +46,9 @@ __Thursday:__
 
 __Friday:__
 * revisit study-speccing
-* pick apart tinytest
+* finish simple_elevator
+  * oop & fp UI's
+  * code reviews
 * [100 days css](https://100dayscss.com)
 
 

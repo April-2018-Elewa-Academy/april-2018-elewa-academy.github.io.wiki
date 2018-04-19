@@ -45,6 +45,10 @@ __Thursday:__
 [apptweak](https://www.apptweak.com)
 
 __Friday:__
+* revisit study-speccing
 * pick apart tinytest
+* [100 days css](https://100dayscss.com)
+
 
 __Weekend:__
+* work on study-speccing tictactoes

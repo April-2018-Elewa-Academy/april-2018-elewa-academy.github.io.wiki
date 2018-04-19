@@ -40,11 +40,11 @@ __Thursday:__
       * [assignment vs comparison](https://gist.github.com): (written to) = (read from)
     * [video: from procedural to oop](https://www.youtube.com/watch?v=rlLuL3jYLvA)
     * [programming paradigms](https://github.com/elewa-academy/General-Resources/tree/master/programming-resources/programming-and-paradigms)
-* pick apart tinytest
 * [Code, Spec, Refactor](https://elewa-academy.github.io/Fundamentals/09-code-specs-refactoring/)
 
 [apptweak](https://www.apptweak.com)
 
 __Friday:__
+* pick apart tinytest
 
 __Weekend:__

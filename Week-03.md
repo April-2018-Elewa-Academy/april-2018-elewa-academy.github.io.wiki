@@ -35,6 +35,7 @@ __Thursday:__
   * Finish process for function
   * Build object
     * [pure functions & objects](https://www.sitepoint.com/functional-programming-pure-functions/)
+    * [impure side effects gist](https://gist.github.com/colevandersWands/c0f44244e72c48790c3f4778e2da291d)
 * pick apart tinytest
 * [Code, Spec, Refactor](https://elewa-academy.github.io/Fundamentals/09-code-specs-refactoring/)
 

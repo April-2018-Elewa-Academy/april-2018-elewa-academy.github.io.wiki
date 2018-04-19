@@ -37,6 +37,7 @@ __Thursday:__
     * [pure functions & objects](https://www.sitepoint.com/functional-programming-pure-functions/)
     * [impure side effects gist](https://gist.github.com/colevandersWands/c0f44244e72c48790c3f4778e2da291d)
     * [fp & oop elevator](https://gist.github.com/colevandersWands/0ecf1b70b0f9641f49e5500356dfe5b4)
+      * [assignment vs comparison](https://gist.github.com): (written to) = (read from)
     * [video: from procedural to oop](https://www.youtube.com/watch?v=rlLuL3jYLvA)
     * [programming paradigms](https://github.com/elewa-academy/General-Resources/tree/master/programming-resources/programming-and-paradigms)
 * pick apart tinytest

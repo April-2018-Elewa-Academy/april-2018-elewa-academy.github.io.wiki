@@ -28,6 +28,8 @@ __Thursday:__
   * hackbelgium
   * liveserver
 * finish simple elevator
+  * step-through recap
+    * hoisting & [function declaration](https://www.davidbcalhoun.com/2011/different-ways-of-defining-functions-in-javascript-this-is-madness/)
   * Finish process for function
   * Build object
 * [Code, Spec, Refactor](https://elewa-academy.github.io/Fundamentals/09-code-specs-refactoring/)

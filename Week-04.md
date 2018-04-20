@@ -3,6 +3,7 @@
 __Monday:__
 * go over repoing tictactoes versions
 * pick apart tinytest
+* simple_elevator code reviews
 
 __Tuesday:__
 * Going to Antwerp

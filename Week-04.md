@@ -7,12 +7,9 @@ __Monday:__
 * simple_elevator code reviews
 
 __Tuesday:__
-* Going to Antwerp
 * weekend day
   * review the first three weeks
   * do fun things
-  * meet hyperion
-  * have a long lunch in beautiful Antwerpen
 
 __Wednesday:__
 

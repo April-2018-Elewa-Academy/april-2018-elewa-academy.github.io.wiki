@@ -6,6 +6,7 @@ __Monday:__
 __Tuesday:__
 
 __Wednesday:__
+* Antwerp & Hyperion
 
 __Thursday:__
 

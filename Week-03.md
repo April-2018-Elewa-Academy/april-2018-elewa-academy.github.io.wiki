@@ -46,6 +46,7 @@ __Thursday:__
 
 __Friday:__
 * revisit study-speccing
+  * [onclick gist](https://gist.github.com/colevandersWands/47ecc2b554e5994b94a85434d7d1cf9d)
 * finish simple_elevator
   * oop & fp UI's
   * code reviews

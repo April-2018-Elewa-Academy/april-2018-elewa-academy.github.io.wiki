@@ -58,6 +58,7 @@ __Friday:__
       * see how full their bottle is
       * add water to their bottle
       * drink from their bottle  
+    * [the gist](https://gist.github.com/colevandersWands/190283ff2a4d0302aca88086022ab71c)
 * [100 days css](https://100dayscss.com)
 
 

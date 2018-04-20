@@ -50,7 +50,8 @@ __Friday:__
   * [step 3 gist](https://gist.github.com/colevandersWands/dca84de04e490aeda3289a77c5acfd82)
   * [step 4 gist](https://gist.github.com/colevandersWands/1a38ab11d7408b0e9c3b1ba3afde49e0)
   * [nested access gist](https://gist.github.com/colevandersWands/87a88b8a6e613cb9ee1005cc7a367fa6)
-* oop & fp UI's
+* oop & fp 
+  * [an article (uses ruby)](https://www.codenewbie.org/blogs/object-oriented-programming-vs-functional-programming)
   * [oop vs fp gas tank](https://gist.github.com/colevandersWands/3a35a06c0450234d7ecfe721fe4095c1)
   * build two water bottles: an fp, and an oop.
     * A user can:

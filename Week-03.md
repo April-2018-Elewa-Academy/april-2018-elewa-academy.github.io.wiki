@@ -49,6 +49,7 @@ __Friday:__
   * [onclick gist](https://gist.github.com/colevandersWands/47ecc2b554e5994b94a85434d7d1cf9d)
   * [step 3 gist](https://gist.github.com/colevandersWands/dca84de04e490aeda3289a77c5acfd82)
   * [step 4 gist](https://gist.github.com/colevandersWands/1a38ab11d7408b0e9c3b1ba3afde49e0)
+  * [nested access gist](https://gist.github.com/colevandersWands/87a88b8a6e613cb9ee1005cc7a367fa6)
 * finish simple_elevator
   * oop & fp UI's
   * code reviews

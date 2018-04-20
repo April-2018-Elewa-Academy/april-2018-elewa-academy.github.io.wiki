@@ -52,7 +52,7 @@ __Friday:__
   * [nested access gist](https://gist.github.com/colevandersWands/87a88b8a6e613cb9ee1005cc7a367fa6)
 * oop & fp UI's
   * [oop vs fp gas tank](https://gist.github.com/colevandersWands/3a35a06c0450234d7ecfe721fe4095c1)
-  * build two water bottles: an fp, and an top.
+  * build two water bottles: an fp, and an oop.
     * A user can:
       * see how full their bottle is
       * add water to their bottle

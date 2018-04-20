@@ -59,3 +59,4 @@ __Friday:__
 
 __Weekend:__
 * work on study-speccing tictactoes
+* [fork and complete this gist](https://gist.github.com/colevandersWands/3a35a06c0450234d7ecfe721fe4095c1)

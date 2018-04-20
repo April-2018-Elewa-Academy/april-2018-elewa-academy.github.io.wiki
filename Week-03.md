@@ -58,10 +58,10 @@ __Friday:__
       * see how full their bottle is
       * add water to their bottle
       * drink from their bottle  
-    * [the gist](https://gist.github.com/colevandersWands/190283ff2a4d0302aca88086022ab71c)
 * [100 days css](https://100dayscss.com)
 
 
 __Weekend:__
 * work on study-speccing tictactoes
 * [fork and complete this gist](https://gist.github.com/colevandersWands/3a35a06c0450234d7ecfe721fe4095c1)
+* [this one too](https://gist.github.com/colevandersWands/190283ff2a4d0302aca88086022ab71c)

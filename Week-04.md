@@ -12,6 +12,7 @@ __Monday:__
   * overview what's left to cover
   * what to do about final two weeks
   * suggest you decide to specialize in FE or BE
+    * weeks 7 & 8 - work with me or flo
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

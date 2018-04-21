@@ -11,7 +11,7 @@ __Monday:__
 * plan rest of bootcamp
   * overview what's left to cover
   * what to do about final two weeks
-  * react weeks
+  * suggest you decide to specialize in FE or BE
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

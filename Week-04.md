@@ -1,21 +1,28 @@
 ### 23/4 - 27/4
 
 __Monday:__
+* __Weekend Day!__
 * finish stuff from last week
 * go over repoing tictactoes versions
   * pick apart tinytest with this technique
 * simple_elevator code reviews
+* review the first three weeks
+* do fun things
 
 __Tuesday:__
-* weekend day
-  * review the first three weeks
-  * do fun things
+* [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)
+
 
 __Wednesday:__
+* [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)
+* [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
 
 __Thursday:__
+* [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
 * tedx in louvain __*la neuve*__ (leave around 4/30)
 
 __Friday:__
+* [User Empathy](https://elewa-academy.github.io/Fundamentals/11-user-empathy/)
 
 __Weekend:__
+* finish User Empathy portfolios

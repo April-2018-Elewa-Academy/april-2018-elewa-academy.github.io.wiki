@@ -2,12 +2,16 @@
 
 __Monday:__
 * __Weekend Day!__
-* finish stuff from last week
-* go over repoing tictactoes versions
-  * pick apart tinytest with this technique
-* simple_elevator code reviews
-* review the first three weeks
-* do fun things
+  * finish stuff from last week
+  * go over repoing tictactoes versions
+    * pick apart tinytest with this technique
+  * simple_elevator code reviews
+  * review the first three weeks
+  * do fun things
+* plan rest of bootcamp
+  * overview what's left to cover
+  * what to do about final two weeks
+  * react weeks
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

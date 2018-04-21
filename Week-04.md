@@ -11,8 +11,9 @@ __Monday:__
 * plan rest of bootcamp
   * overview what's left to cover
   * what to do about final two weeks
-  * suggest you decide to specialize in FE or BE
-    * weeks 7 & 8 - work with me or flo
+  * suggest you specialize in weeks 7 & 8
+    * frontend/react with Flo
+    * backend/design-patterns with me
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

@@ -9,13 +9,13 @@ __Tuesday:__
 * [Testing Modules](https://elewa-academy.github.io/Modular-Design/04-testing-modules/)
 
 __Wednesday:__
-* [Async Interactions](https://elewa-academy.github.io/Modular-Design/03-async-interactions/)
+* [Inheritance](https://elewa-academy.github.io/Modular-Design/05-inheritance/)
 * Antwerp & Hyperion
 
 __Thursday:__
-* [Async Interactions](https://elewa-academy.github.io/Modular-Design/03-async-interactions/)
+* [Async Interactions](https://elewa-academy.github.io/Modular-Design/06-async-interactions/)
 
 __Friday:__
-* [Async Interactions](https://elewa-academy.github.io/Modular-Design/03-async-interactions/)
+* [Async Interactions](https://elewa-academy.github.io/Modular-Design/06-async-interactions/)
 
 __Weekend:__

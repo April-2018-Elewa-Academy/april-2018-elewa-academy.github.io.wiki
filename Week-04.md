@@ -11,18 +11,18 @@ __Monday:__
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)
-
+* [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
 
 __Wednesday:__
-* [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)
 * [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
 
 __Thursday:__
-* [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
+* [User Empathy](https://elewa-academy.github.io/Fundamentals/11-user-empathy/)
 * tedx in louvain __*la neuve*__ (leave around 4/30)
 
 __Friday:__
-* [User Empathy](https://elewa-academy.github.io/Fundamentals/11-user-empathy/)
+* [UPJS](https://elewa-academy.github.io/Modular-Design/00-ultra-practical-javascript/)
 
 __Weekend:__
 * finish User Empathy portfolios
+* finish Ultra-Practical JavaScript

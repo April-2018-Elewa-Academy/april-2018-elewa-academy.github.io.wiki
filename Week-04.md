@@ -18,6 +18,7 @@ __Monday:__
 * [Mariana's bottle app for code review](https://gist.github.com/Mariana88/0acf28de1194c8bcbdcb382e30600a91)
 * [Marta's specs to be checked](https://github.com/1n3ffbl3/studying-with-specs/tree/master)
 * [Jake's nested objects](https://gist.github.com/JakeDuke/595c5d97fc194e14d1030264875a0291)
+* [Marta's almost perfect water bottle solution + specs](https://gist.github.com/1n3ffbl3/6fbcf77e6c9db523b9dfb11b16f3f40a)
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

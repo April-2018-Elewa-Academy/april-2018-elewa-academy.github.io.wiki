@@ -27,7 +27,7 @@ __Thursday:__
 * tedx in louvain __*la neuve*__ (leave around 4/30)
 
 __Friday:__
-* [UPJS](https://elewa-academy.github.io/Modular-Design/00-ultra-practical-javascript/)
+* [Ultra-Practical JavaScript](https://elewa-academy.github.io/Modular-Design/)
 
 __Weekend:__
 * finish User Empathy portfolios

@@ -16,7 +16,7 @@ __Monday:__
     * backend/design-patterns with me
 * [simple-elevator repo](https://github.com/elewa-student/simple-elevator)
 * [Mariana's bottle app for code review](https://gist.github.com/Mariana88/0acf28de1194c8bcbdcb382e30600a91)
-* [Marta's specs to be checked] (https://github.com/1n3ffbl3/studying-with-specs/tree/master)
+* [Marta's specs to be checked](https://github.com/1n3ffbl3/studying-with-specs/tree/master)
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

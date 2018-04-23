@@ -4,7 +4,7 @@ __Monday:__
 * __Weekend Day!__
   * finish stuff from last week
   * go over repoing tictactoes versions
-    * pick apart tinytest with this technique
+  * pick apart tinytest with this technique
   * simple_elevator code reviews
   * review the first three weeks
   * do fun things

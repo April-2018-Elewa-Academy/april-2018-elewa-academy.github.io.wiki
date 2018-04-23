@@ -15,7 +15,7 @@ __Monday:__
     * frontend/react with Flo
     * backend/design-patterns with me
 * [simple-elevator repo](https://github.com/elewa-student/simple-elevator)
-* [Mariana's bottle app for code review] (https://gist.github.com/Mariana88/0acf28de1194c8bcbdcb382e30600a91)
+* [Mariana's bottle app for code review](https://gist.github.com/Mariana88/0acf28de1194c8bcbdcb382e30600a91)
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

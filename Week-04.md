@@ -14,6 +14,7 @@ __Monday:__
   * suggest you specialize in weeks 7 & 8
     * frontend/react with Flo
     * backend/design-patterns with me
+* [simple-elevator repo](https://github.com/elewa-student/simple-elevator)
 
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)

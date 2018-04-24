@@ -26,6 +26,7 @@ __Tuesday:__
 * [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
 * udacity course ud356
 * [Flexbox Dev Plan](https://github.com/elewa-student/flexbox-puzzle-development)
+
 __Wednesday:__
 * [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
 

@@ -24,6 +24,7 @@ __Monday:__
 __Tuesday:__
 * [TDD](https://elewa-academy.github.io/Fundamentals/09-tdd-katas/)
 * [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
+* udacity course ud356
 
 __Wednesday:__
 * [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)

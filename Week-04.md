@@ -28,7 +28,7 @@ __Tuesday:__
 * List of books:
      * [Good books for beginners to go to semi-advanced level](https://www.wiley.com/en-us/Web+Design+with+HTML%2C+CSS%2C+JavaScript+and+jQuery+Set-p-9781118907443) 
      * [Payable for print version: Structured with interesting informations; set of books for free in online form](https://github.com/getify/You-Dont-Know-JS)
-     * [A must read position for people that want to "really" understand how javascript works. FOR FREE(http://eloquentjavascript.net/)
+     * [A must read position for people that want to "really" understand how javascript works. FOR FREE](http://eloquentjavascript.net/)
      * [A must read position to go though all the changes from ES5 -Ecma Script version 5- to current version](http://exploringjs.com/) 
      * [Great canadian teacher, which many javascript tutorials (some of the excercises you already did by javascript 30 day challenge](https://wesbos.com/courses/)
 

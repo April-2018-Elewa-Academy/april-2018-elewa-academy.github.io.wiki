@@ -29,6 +29,7 @@ __Tuesday:__
 
 __Wednesday:__
 * [Organizing Development](https://elewa-academy.github.io/Fundamentals/10-organizing-development/)
+* [Flexbox project reflection](https://github.com/April-2018-Elewa-Academy/flexbox-puzzle/tree/master/reflections)
 
 __Thursday:__
 * [User Empathy](https://elewa-academy.github.io/Fundamentals/11-user-empathy/)

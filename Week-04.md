@@ -33,7 +33,7 @@ __Wednesday:__
 
 __Thursday:__
 * [User Empathy](https://elewa-academy.github.io/Fundamentals/11-user-empathy/)
-* tedx in louvain __*la neuve*__ (leave around 4/30)
+* tedx in louvain __*la neuve*__ 
 
 __Friday:__
 * [Ultra-Practical JavaScript](https://elewa-academy.github.io/Modular-Design/)

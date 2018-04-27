@@ -37,6 +37,7 @@ __Thursday:__
 
 __Friday:__
 * [Ultra-Practical JavaScript](https://elewa-academy.github.io/Modular-Design/)
+* [HTML5: The Missing Manual by Matthew MacDonald shows you how to build web apps that include video tools, dynamic graphics, geolocation, offline features, and responsive layouts for mobile devices](http://shop.oreilly.com/product/0636920029243.do)
 
 __Weekend:__
 * finish User Empathy portfolios

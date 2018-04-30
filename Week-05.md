@@ -2,6 +2,7 @@
 
 __Monday:__
 * [MVC](https://elewa-academy.github.io/Modular-Design/)
+* [todo mvc with versions](https://gist.github.com/colevandersWands/b854a8ab7247c5826d8fdbf35136a071)
 * Rafal has our last hour
 
 __Tuesday:__

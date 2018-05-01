@@ -10,9 +10,12 @@ __Monday:__
 
 __Tuesday:__
 * [Dependency Injection](https://elewa-academy.github.io/Modular-Design/)
+  * [src vs runtime specs - gist](https://gist.github.com/colevandersWands/71e67f8c24d448f118b6cfe6fafbd8a0)
 * [Testing Modules](https://elewa-academy.github.io/Modular-Design/)
 
+
 __Wednesday:__
+* [Testing Modules](https://elewa-academy.github.io/Modular-Design/)
 * [Inheritance](https://elewa-academy.github.io/Modular-Design/)
 * Antwerp & Hyperion
 

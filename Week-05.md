@@ -16,10 +16,11 @@ __Tuesday:__
 
 __Wednesday:__
 * [Testing Modules](https://elewa-academy.github.io/Modular-Design/)
-* [Inheritance](https://elewa-academy.github.io/Modular-Design/)
+  * [pythontutor tressa assert](https://goo.gl/9yWfUU)
 * Antwerp & Hyperion
 
 __Thursday:__
+* [Inheritance](https://elewa-academy.github.io/Modular-Design/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
 
 __Friday:__

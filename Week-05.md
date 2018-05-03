@@ -23,6 +23,7 @@ __Thursday:__
 * [App to test](https://gist.github.com/1n3ffbl3/849aba982b14d2a945926382d334be26)
 * Mariana's tests example - look at file named [userManagement_test.js](https://github.com/Mariana88/Telepathometer/tree/master/1stVersion/tests)
 * [Jake's tests](https://github.com/JakeDuke/Tests-with-simple-libraries)
+* [Marta'a tests](https://github.com/1n3ffbl3/App-objects)
 * [Article about Truthly and Falsy](https://www.sitepoint.com/javascript-truthy-falsy/)
 
 __Friday:__

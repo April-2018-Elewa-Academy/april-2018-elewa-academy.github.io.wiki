@@ -22,6 +22,7 @@ __Wednesday:__
 __Thursday:__
 * [Inheritance](https://elewa-academy.github.io/Modular-Design/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
+* [App to test](https://gist.github.com/1n3ffbl3/849aba982b14d2a945926382d334be26.js)
 
 __Friday:__
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/)

@@ -25,6 +25,7 @@ __Thursday:__
 * [Jake's tests](https://github.com/JakeDuke/Tests-with-simple-libraries)
 * [Marta'a tests](https://github.com/1n3ffbl3/App-objects)
 * [Article about Truthly and Falsy](https://www.sitepoint.com/javascript-truthy-falsy/)
+* [make this work](https://gist.github.com/colevandersWands/7bc3534aec4cfbeb266babfc34721f8f)
 
 __Friday:__
 * [Inheritance](https://elewa-academy.github.io/Modular-Design/)

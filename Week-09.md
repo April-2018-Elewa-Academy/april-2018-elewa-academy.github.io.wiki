@@ -1,5 +1,6 @@
 ### 28/5 - 1/6
 
+Start final projects.
 
 __Monday:__
 

@@ -32,3 +32,4 @@ __Friday:__
 * [Async](https://elewa-academy.github.io/Modular-Design/)
 
 __Weekend:__
+* [Recommended study app](https://github.com/elewa-academy/Modular-Design/tree/master/04-testing-modules/apps-tested-with-class-library/apps/basic-browser-app-async)

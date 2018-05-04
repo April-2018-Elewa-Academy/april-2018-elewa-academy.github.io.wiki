@@ -29,6 +29,5 @@ __Thursday:__
 
 __Friday:__
 * [Inheritance](https://elewa-academy.github.io/Modular-Design/)
-* [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
 
 __Weekend:__

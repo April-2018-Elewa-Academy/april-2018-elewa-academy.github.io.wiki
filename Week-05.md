@@ -30,7 +30,7 @@ __Thursday:__
 __Friday:__
 * [Inheritance](https://elewa-academy.github.io/Modular-Design/)
 * [Async](https://elewa-academy.github.io/Modular-Design/)
-* [stacks & queues](https://github.com/elewa-academy/General-Resources/blob/master/cs-101/data-structures/0-stack.md)
+* [stacks & queues](https://github.com/elewa-academy/General-Resources/blob/master/cs-101/data-structures/)
 
 __Weekend:__
 * [Recommended study app](https://github.com/elewa-academy/Modular-Design/tree/master/04-testing-modules/apps-tested-with-class-library/apps/basic-browser-app-async)

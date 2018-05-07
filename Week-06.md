@@ -10,7 +10,6 @@ __Monday:__
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
 * Afternoon: Evan goes to [the parliament](https://www.eventbrite.com/e/panel-women-in-technology-and-innovation-european-parliament-tickets-45300125896) - invited to a panel on women in technology
 
-
 __Tuesday:__
 * [Services](https://elewa-academy.github.io/APIs/2-services/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/) 

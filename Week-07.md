@@ -10,4 +10,4 @@ __Thursday:__
 
 __Friday:__
 
-__Weekend:__
+__Weekend:__ SUNDAY 20/05 classes from 10:00 to 18:00 in Digityser

@@ -11,4 +11,4 @@ __Thursday:__
 
 __Friday:__
 
-__Weekend:__
+__Weekend:__SATURDAY 26/05 from 10:00 to ~15:00 classes in Digityser

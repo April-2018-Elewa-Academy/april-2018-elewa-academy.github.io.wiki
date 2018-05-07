@@ -3,7 +3,7 @@
 
 __Monday:__
 
-__Tuesday:__
+__Tuesday:__ Google 
 
 __Wednesday:__
 

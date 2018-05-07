@@ -13,8 +13,7 @@ __Monday:__
 
 __Tuesday:__
 * [Services](https://elewa-academy.github.io/APIs/2-services/)
-* [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
-* [Google Visit] Field Trip to Google Digital Atelier. Meet in class at 9.30am and walk to Central Station. 
+* [Async Interactions](https://elewa-academy.github.io/Modular-Design/) 
 
 __Wednesday:__
 * [CLI's](https://elewa-academy.github.io/APIs/3-clis/)

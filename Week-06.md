@@ -1,8 +1,10 @@
 ### 7/5 - 11/5
 
 __Monday:__
-* [call tutor](https://gist.github.com/colevandersWands/5dd6c5e510a9a6116573095c44c2049a)
-* [binding model](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)
+* the day's gists
+  * [call tutor](https://gist.github.com/colevandersWands/5dd6c5e510a9a6116573095c44c2049a)
+  * [binding model](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)
+  * [orcas & swallows](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)
 * [CRUD](https://elewa-academy.github.io/APIs/1-crud/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
 * Afternoon: Evan goes to [the parliament](https://www.eventbrite.com/e/panel-women-in-technology-and-innovation-european-parliament-tickets-45300125896) - invited to a panel on women in technology

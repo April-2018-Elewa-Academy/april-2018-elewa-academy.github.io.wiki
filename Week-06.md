@@ -6,13 +6,14 @@ __Monday:__
   * [binding model](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)
   * [orcas & swallows](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)
   * [call, bind, this](https://gist.github.com/colevandersWands/6a84d2ce03414456d1d57960d29b8ca0)
-* [CRUD](https://elewa-academy.github.io/APIs/1-crud/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/)
 * Afternoon: Evan goes to [the parliament](https://www.eventbrite.com/e/panel-women-in-technology-and-innovation-european-parliament-tickets-45300125896) - invited to a panel on women in technology
 Jake/Chris_Final: https://gist.github.com/christian1006/6cbdd876ed722b5a1051c8be6905f1fe
 __Tuesday:__
+* [CRUD](https://elewa-academy.github.io/APIs/1-crud/)
 * [Services](https://elewa-academy.github.io/APIs/2-services/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/) 
+* [you don't know js - closures](https://github.com/getify/You-Dont-Know-JS/blob/master/scope%20%26%20closures/ch5.md)
 
 __Wednesday:__
 * [CLI's](https://elewa-academy.github.io/APIs/3-clis/)

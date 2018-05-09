@@ -16,11 +16,16 @@ __Tuesday:__
 * [Services](https://elewa-academy.github.io/APIs/2-services/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/) 
 * [you don't know js - closures](https://github.com/getify/You-Dont-Know-JS/blob/master/scope%20%26%20closures/ch5.md)
-* [how the ttt_service builds](https://gist.github.com/1n3ffbl3/595459f515fc2c5bd018135e9afe72ef)
+
 
 __Wednesday:__
 * [CLI's](https://elewa-academy.github.io/APIs/3-clis/)
 * [API's](https://elewa-academy.github.io/APIs/3-apis/)
+* binding object methods
+  * [in ttt_service](https://github.com/elewa-academy/APIs/blob/master/2-services/services-architecture-project/tictactoe-service/index.js)
+  * [source & new object example](https://goo.gl/uBmThu) 
+  * [in add_async_bind](https://github.com/elewa-academy/APIs/blob/master/2-services/service-refactor/0-app-component/components/controller.js)
+  * [another gist](https://gist.github.com/1n3ffbl3/595459f515fc2c5bd018135e9afe72ef)
 
 __Thursday:__
 * [API's](https://elewa-academy.github.io/APIs/3-apis/)

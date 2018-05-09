@@ -3,6 +3,7 @@
 __Monday:__
 
 [Components ES6](https://jsfiddle.net/2rnovaL3/)
+[Very useful article and website](https://css-tricks.com/reactive-uis-vanillajs-part-1-pure-functional-style/)
 
 __Tuesday:__
 

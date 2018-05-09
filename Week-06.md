@@ -22,6 +22,7 @@ __Wednesday:__
 * [CLI's](https://elewa-academy.github.io/APIs/3-clis/)
 * [API's](https://elewa-academy.github.io/APIs/3-apis/)
 * binding object methods
+  * [one gist to rule them all](https://gist.github.com/colevandersWands/cd621df81e3f480e0ffa1e82c835d00a)
   * [in ttt_service](https://github.com/elewa-academy/APIs/blob/master/2-services/services-architecture-project/tictactoe-service/index.js)
   * [source & new object example](https://goo.gl/uBmThu) 
   * [in add_async_bind](https://github.com/elewa-academy/APIs/blob/master/2-services/service-refactor/0-app-component/components/controller.js)

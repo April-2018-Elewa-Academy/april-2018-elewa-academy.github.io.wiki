@@ -16,7 +16,7 @@ __Tuesday:__
 * [Services](https://elewa-academy.github.io/APIs/2-services/)
 * [Async Interactions](https://elewa-academy.github.io/Modular-Design/) 
 * [you don't know js - closures](https://github.com/getify/You-Dont-Know-JS/blob/master/scope%20%26%20closures/ch5.md)
-* [Check it out in pythontutor](https://gist.github.com/1n3ffbl3/595459f515fc2c5bd018135e9afe72ef)
+* [how the ttt_service builds](https://gist.github.com/1n3ffbl3/595459f515fc2c5bd018135e9afe72ef)
 
 __Wednesday:__
 * [CLI's](https://elewa-academy.github.io/APIs/3-clis/)

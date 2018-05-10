@@ -34,6 +34,7 @@ __Thursday:__
 * Rafal 2.0 - web services
 * [MVCL-H](https://github.com/elewa-academy/General-Resources/blob/master/application-design/mvc-lh/README.md)
 * [Command line arguments format](http://stackabuse.com/command-line-arguments-in-node-js/)
+* [More DataStructure exercises](https://github.com/elewa-academy/General-Resources/tree/master/cs-101/data-structures)
 
 __Friday:__
 * [API's](https://elewa-academy.github.io/APIs/)

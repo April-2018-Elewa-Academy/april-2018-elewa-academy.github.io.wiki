@@ -30,10 +30,10 @@ __Wednesday:__
 * [THE json](http://www.json.org)
 
 __Thursday:__
-* [API's](https://elewa-academy.github.io/APIs/3-apis/)
+* [API's](https://elewa-academy.github.io/APIs/)
 * Rafal 2.0 - web services
 
 __Friday:__
-* [API's](https://elewa-academy.github.io/APIs/3-apis/)
+* [API's](https://elewa-academy.github.io/APIs/)
 
 __Weekend:__

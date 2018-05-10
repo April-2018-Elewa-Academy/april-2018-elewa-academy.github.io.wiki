@@ -32,6 +32,7 @@ __Wednesday:__
 __Thursday:__
 * [API's](https://elewa-academy.github.io/APIs/)
 * Rafal 2.0 - web services
+* [MVCL-H](https://github.com/elewa-academy/General-Resources/blob/master/application-design/mvc-lh/README.md)
 
 __Friday:__
 * [API's](https://elewa-academy.github.io/APIs/)

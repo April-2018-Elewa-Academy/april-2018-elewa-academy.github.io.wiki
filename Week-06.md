@@ -38,5 +38,6 @@ __Thursday:__
 
 __Friday:__
 * [API's](https://elewa-academy.github.io/APIs/)
+* [Build a RESTful API Using Node and Express 4](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
 
 __Weekend:__

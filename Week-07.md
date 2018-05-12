@@ -2,6 +2,7 @@
 
 __Monday:__
 * [Vanilla Fullstack - Frontend/Backend](https://elewa-academy.github.io/Vanilla-Fullstack/)
+* Good [article](https://www.sitepoint.com/object-oriented-javascript-deep-dive-es6-classes/) to understand difference between classes and ES5 construtors (Enjoy! Mariana:)
 
 __Tuesday:__
 * [Vanilla Fullstack - Fullstack](https://elewa-academy.github.io/Vanilla-Fullstack/)

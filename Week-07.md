@@ -9,6 +9,9 @@ __Tuesday:__
 
 __Wednesday:__
 * [Vanilla Fullstack - Frontend State](https://elewa-academy.github.io/Vanilla-Fullstack/)
+* Express exercises/tutorials
+  * [Traversy: from scratch](https://www.youtube.com/watch?v=k_0ZzvHbNBQ)
+  * [Traversy: RESTful API](https://www.youtube.com/watch?v=eB9Fq9I5ocs)
 * [LeWagon Job Fair](https://www.meetup.com/Le-Wagon-Brussels-Coding-Bootcamp/events/250780423/?rv=me1&_xtd=gatlbWFpbF9jbGlja9oAJGNmZDM5ZGZiLWFlNTMtNDUwZS1hOTI2LTIzODc5MzRlMGM5Yw&_af=event&_af_eid=250780423&https=on)
 
 __Thursday:__

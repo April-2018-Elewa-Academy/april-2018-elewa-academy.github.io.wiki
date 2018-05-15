@@ -9,6 +9,7 @@ __Tuesday:__
 
 __Wednesday:__
 * [Vanilla Fullstack - Frontend State](https://elewa-academy.github.io/Vanilla-Fullstack/)
+* [LeWagon Job Fair](https://www.meetup.com/Le-Wagon-Brussels-Coding-Bootcamp/events/250780423/?rv=me1&_xtd=gatlbWFpbF9jbGlja9oAJGNmZDM5ZGZiLWFlNTMtNDUwZS1hOTI2LTIzODc5MzRlMGM5Yw&_af=event&_af_eid=250780423&https=on)
 
 __Thursday:__
 * [Vanilla Fullstack - Automated Tasks](https://elewa-academy.github.io/Vanilla-Fullstack/)

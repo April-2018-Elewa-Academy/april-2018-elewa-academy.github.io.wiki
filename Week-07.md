@@ -8,7 +8,7 @@ __Tuesday:__
 * [Vanilla Fullstack - Fullstack](https://elewa-academy.github.io/Vanilla-Fullstack/)
 
 __Wednesday:__
-* [Vanilla Fullstack - Frontend State](https://elewa-academy.github.io/Vanilla-Fullstack/)
+* Using the express documentation
 * Express exercises/tutorials/tutorials
   * [Traversy: from scratch](https://www.youtube.com/watch?v=k_0ZzvHbNBQ)
   * [Traversy: RESTful API](https://www.youtube.com/watch?v=eB9Fq9I5ocs)
@@ -25,6 +25,7 @@ __Thursday:__
 
 
 __Friday:__
+* [Vanilla Fullstack - Frontend State](https://elewa-academy.github.io/Vanilla-Fullstack/)
 * Frontend for serious
   * [Components ES6](https://jsfiddle.net/2rnovaL3/)
   * [Very useful article and website](https://css-tricks.com/reactive-uis-vanillajs-part-1-pure-functional-style/)

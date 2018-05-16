@@ -19,13 +19,15 @@ __Wednesday:__
 * [LeWagon Job Fair](https://www.meetup.com/Le-Wagon-Brussels-Coding-Bootcamp/events/250780423/?rv=me1&_xtd=gatlbWFpbF9jbGlja9oAJGNmZDM5ZGZiLWFlNTMtNDUwZS1hOTI2LTIzODc5MzRlMGM5Yw&_af=event&_af_eid=250780423&https=on)
 
 __Thursday:__
-* [Vanilla Fullstack - Automated Tasks](https://elewa-academy.github.io/Vanilla-Fullstack/)
+* [good express tutorial (article + videos)](https://medium.com/@jeffandersen/building-a-node-js-rest-api-with-express-46b0901f29b6)
 * Final project planning, preparing for frontend
+
 
 
 
 __Friday:__
 * [Vanilla Fullstack - Frontend State](https://elewa-academy.github.io/Vanilla-Fullstack/)
+* [Vanilla Fullstack - Automated Tasks](https://elewa-academy.github.io/Vanilla-Fullstack/)
 * Frontend for serious
   * [Components ES6](https://jsfiddle.net/2rnovaL3/)
   * [Very useful article and website](https://css-tricks.com/reactive-uis-vanillajs-part-1-pure-functional-style/)

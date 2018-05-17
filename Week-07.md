@@ -21,6 +21,7 @@ __Wednesday:__
 __Thursday:__
 * [good express tutorial (article + videos)](https://medium.com/@jeffandersen/building-a-node-js-rest-api-with-express-46b0901f29b6)
 * [to-diagram](https://github.com/elewa-academy/Vanilla-Fullstack/tree/master/2-fullstack/to-diagram)
+* [better-to-diagram](https://github.com/elewa-academy/Vanilla-Fullstack/tree/master/2-fullstack/better-to-diagram)
 * Final project planning, preparing for frontend
 
 

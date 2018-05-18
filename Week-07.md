@@ -31,6 +31,8 @@ __Friday:__
 * [Vanilla Fullstack - Frontend State](https://elewa-academy.github.io/Vanilla-Fullstack/)
   * [Components ES6](https://jsfiddle.net/2rnovaL3/)
   * [Very useful article and website](https://css-tricks.com/reactive-uis-vanillajs-part-1-pure-functional-style/)
+  * [For Chris](https://gist.github.com/JakeDuke/0d21a2076be2b9cfd45833d122250c6b)
+
 
 
 __Weekend:__ SUNDAY 20/05 classes from 10:00 to 18:00 in Digityser

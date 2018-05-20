@@ -1,8 +1,10 @@
 ### 21/5 - 25/5
 
+* [Final Project Resources](https://elewa-academy.github.io/Final-Project-Resources/)
 
 __Monday:__
-* [Final Project Resources](https://elewa-academy.github.io/Final-Project-Resources/)
+* Morning: More Vue.js
+* Afternoon: Vue practice - from Rafal, and applying it to final projects
 
 
 __Tuesday:__ 

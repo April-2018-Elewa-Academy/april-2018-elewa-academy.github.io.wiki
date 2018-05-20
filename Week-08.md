@@ -2,8 +2,11 @@
 
 
 __Monday:__
+* [Final Project Resources](https://elewa-academy.github.io/Final-Project-Resources/)
 
-__Tuesday:__ Google 
+
+__Tuesday:__ 
+* Google 
 
 __Wednesday:__
 

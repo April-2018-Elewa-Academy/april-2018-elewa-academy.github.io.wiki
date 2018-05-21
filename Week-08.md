@@ -5,6 +5,7 @@
 __Monday:__
 * Morning: More Vue.js
 * Afternoon: Vue practice - from Rafal, and applying it to final projects
+* Axios: [the response object](https://github.com/axios/axios/#response-schema)
 
 
 __Tuesday:__ 

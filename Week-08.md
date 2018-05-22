@@ -12,6 +12,7 @@ __Monday:__
 __Tuesday:__ 
 * [a dummy backend](https://jsonplaceholder.typicode.com)
 * Google 
+* [button removes component](http://jsbin.com/figubitiro/edit?html,js,output)
 
 __Wednesday:__
 

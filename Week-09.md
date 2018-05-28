@@ -4,6 +4,8 @@ Start final projects.
 
 __Monday:__
 
+ * https://jakeduke.github.io/Portfolio/
+
 __Tuesday:__
 
 __Wednesday:__

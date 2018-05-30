@@ -1,5 +1,25 @@
 We'll use this wiki to keep track of daily projects, sessions, and code alongs.
 
+___
+
+companies asking about you:
+* [manual.to](https://manual.to) 
+  * sales & dev in belgium and UK
+  * this is a neat company
+* LiLo - in Leuven.  don't know much about them
+* [myfood mykingdom](myfoodmykingdom.com) - no more info than that
+* mic mac miniscule - that's all i know
+* covevent - node.js, angular, ionic
+* elimity - that's all i know
+* survey anyplace - that's all i know
+* daltix - ghent, lisbon 
+* my global dreams - that's all i know
+* www.playitsafe.eu - in kortrijk, looking for frontend divs
+* helpper - "bring it on" (direct quote)
+* co-libry - that's all i know
+* more to come.  
+
+___
 
 This home page is your place to leave notes or make plans together
 

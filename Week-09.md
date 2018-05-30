@@ -9,6 +9,7 @@ __Monday:__
 __Tuesday:__
 
 __Wednesday:__
+* [proto-vuex from scratch](https://gist.github.com/colevandersWands/8b2228b32e115e5ad4dc0ab79afff589)
 
 __Thursday:__
 

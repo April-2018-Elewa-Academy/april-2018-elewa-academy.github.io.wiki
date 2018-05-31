@@ -15,6 +15,7 @@ __Wednesday:__
 * [frontend/backend state coordinated by a store](https://github.com/elewa-academy/vanilla-state-management)
 
 __Thursday:__
+* [surveyanywhere](https://www.student.be/en/internships/front-end-web-developer-voor-een-jonge-bruisende-startup )
 
 __Friday:__
 

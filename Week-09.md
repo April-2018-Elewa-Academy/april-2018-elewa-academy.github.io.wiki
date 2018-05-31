@@ -16,6 +16,7 @@ __Wednesday:__
 
 __Thursday:__
 * [surveyanywhere](https://www.student.be/en/internships/front-end-web-developer-voor-een-jonge-bruisende-startup )
+* [studaro](www.studaro.com/students) - a platform for finding positions
 
 __Friday:__
 

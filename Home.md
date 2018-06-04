@@ -3,6 +3,7 @@ We'll use this wiki to keep track of daily projects, sessions, and code alongs.
 ___
 
 companies asking about you:
+* [flopstarter](http://flopstarter.com)
 * [manual.to](https://manual.to) 
   * sales & dev in belgium and UK
   * this is a neat company

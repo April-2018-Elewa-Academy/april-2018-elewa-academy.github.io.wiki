@@ -17,7 +17,22 @@ companies asking about you:
 * www.playitsafe.eu - in kortrijk, looking for frontend divs
 * helpper - "bring it on" (direct quote)
 * co-libry - that's all i know
-* more to come.  
+* [surveyanywhere](https://www.student.be/en/internships/front-end-web-developer-voor-een-jonge-bruisende-startup )
+* [studaro](www.studaro.com/students) - a platform for finding positions
+* -------------------- new this weekend -------------------------------
+* piximate - frontend / angular
+* [team rialto](https://www.facebook.com/getrialto/?fref=gc&dti=640113766056978&hc_location=ufi) - real estate startup in Ghent
+* [Buffle](https://www.medianetvlaanderen.be/en/leden/buffl) - survey design tool.  looking for interns, and very flexible in hours/work/...
+* [settlemint](https://www.facebook.com/settlemint/?fref=gc&dti=640113766056978&hc_location=ufi) - helps companies build blockchains.  
+* [build-eye](https://medium.com/buildeye/start-up-buildeye-makes-strong-start-with-innovative-communication-platform-for-construction-sector-e5d0f19393f1) - a construction startup
+* [pozyx](https://www.pozyx.io) - raspberry pi, embedded things.  
+* [overture.ai](www.overture.ai) - an AI platform
+* [trooper.be](https://www.trooper.be)
+* LiLo - translation startup.  no web presence but i can put you in touch with the guy
+* Macty.eu - AI for fashion e-commerce
+
+
+
 
 ___
 

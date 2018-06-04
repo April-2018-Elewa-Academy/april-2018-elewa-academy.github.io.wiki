@@ -1,5 +1,7 @@
 ### 4/6 - 8/6
 
+* [Final Project Resources](https://elewa-academy.github.io/Final-Project-Resources/)
+
 
 __Monday:__
 

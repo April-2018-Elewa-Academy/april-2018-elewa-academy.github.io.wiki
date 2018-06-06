@@ -2,6 +2,11 @@
 
 * [Final Project Resources](https://elewa-academy.github.io/Final-Project-Resources/)
 
+Jake:
+* [angular for vue people](https://dev.to/aspittel/learning-angular-5-as-a-react-and-vue-developer-5dp3)
+* [What is ionic](https://www.youtube.com/watch?v=1Z3oJMHbg50)
+* what is typescript
+  * [hashnode](https://hashnode.com/post/what-are-a-few-comparative-differences-between-typescript-and-javascript-ecma5-or-6-ciskn0qr201uuzn53o3ji5ewq), [quora](https://www.quora.com/What-is-the-difference-between-JavaScript-and-type-script-1)
 
 __Monday:__
 

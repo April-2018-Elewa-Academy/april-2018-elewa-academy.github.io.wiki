@@ -7,6 +7,7 @@ Jake:
 * [What is ionic](https://www.youtube.com/watch?v=1Z3oJMHbg50)
 * what is typescript
   * [hashnode](https://hashnode.com/post/what-are-a-few-comparative-differences-between-typescript-and-javascript-ecma5-or-6-ciskn0qr201uuzn53o3ji5ewq), [quora](https://www.quora.com/What-is-the-difference-between-JavaScript-and-type-script-1)
+* [pythontutor does typescript](http://www.pythontutor.com/typescript.html#mode=edit)
 * [quick intro to typescript](https://www.typescriptlang.org/docs/tutorial.html)
 
 __Monday:__

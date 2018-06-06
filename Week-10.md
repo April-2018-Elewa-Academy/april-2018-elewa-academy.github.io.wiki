@@ -9,6 +9,10 @@ __Tuesday:__
 * [sessions example](https://github.com/jankeLearning/content-code/blob/984c41def629fd9b72f3c094c1b12a75f76f9380/Week%2005-6/2-sessions-intro/server.js)
 
 __Wednesday:__
+* [super basic vue-router auth](https://codepen.io/takatama/pen/zoNeWP)
+* [More advanced example](https://gist.github.com/hfalucas/60cb40c62e2e13e6c797f4887e43c8f6)
+* [Best practices article](https://blog.sqreen.io/authentication-best-practices-vue/)
+
 
 __Thursday:__
 

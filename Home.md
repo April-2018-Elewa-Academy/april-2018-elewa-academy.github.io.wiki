@@ -2,6 +2,9 @@ We'll use this wiki to keep track of daily projects, sessions, and code alongs.
 
 ___
 
+Interview prep material from Rafal: [here](https://github.com/elewa-academy/General-Resources/wiki/interview-prep)
+___
+
 companies asking about you:
 * [flopstarter](http://flopstarter.com)
 * [manual.to](https://manual.to) 

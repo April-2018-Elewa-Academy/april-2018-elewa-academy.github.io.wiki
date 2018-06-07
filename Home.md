@@ -31,6 +31,10 @@ companies asking about you:
 * [trooper.be](https://www.trooper.be)
 * LiLo - translation startup.  no web presence but i can put you in touch with the guy
 * Macty.eu - AI for fashion e-commerce
+* ------------------------ more ----------------------------
+* https://cparkapp.com
+* https://www.sleepability.be
+* https://www.gemsotec.com
 
 
 

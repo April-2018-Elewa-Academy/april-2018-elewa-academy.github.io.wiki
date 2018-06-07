@@ -1,5 +1,7 @@
 We'll use this wiki to keep track of daily projects, sessions, and code alongs.
 
+[so cool visualization](https://bogdan-lyashenko.github.io/js-code-to-svg-flowchart/docs/live-editor/index.html)
+
 ___
 
 Interview prep material from Rafal: [here](https://github.com/elewa-academy/General-Resources/wiki/interview-prep)

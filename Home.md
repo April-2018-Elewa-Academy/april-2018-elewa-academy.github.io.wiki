@@ -29,7 +29,6 @@ companies asking about you:
 * piximate - frontend / angular
 * [team rialto](https://www.facebook.com/getrialto/?fref=gc&dti=640113766056978&hc_location=ufi) - real estate startup in Ghent
 * [Buffle](https://www.medianetvlaanderen.be/en/leden/buffl) - survey design tool.  looking for interns, and very flexible in hours/work/...
-* [settlemint](https://www.facebook.com/settlemint/?fref=gc&dti=640113766056978&hc_location=ufi) - helps companies build blockchains.  
 * [build-eye](https://medium.com/buildeye/start-up-buildeye-makes-strong-start-with-innovative-communication-platform-for-construction-sector-e5d0f19393f1) - a construction startup
 * [pozyx](https://www.pozyx.io) - raspberry pi, embedded things.  
 * [overture.ai](www.overture.ai) - an AI platform
@@ -39,7 +38,7 @@ companies asking about you:
 * ------------------------ more ----------------------------
 * https://cparkapp.com
 * https://www.sleepability.be
-* https://www.gemsotec.com
+
 
 
 

@@ -7,15 +7,18 @@ ___
 Interview prep material from Rafal: [here](https://github.com/elewa-academy/General-Resources/wiki/interview-prep)
 ___
 
+HB: heard back from the company. 
+
+
 companies asking about you:
 * [flopstarter](http://flopstarter.com)
-* [manual.to](https://manual.to) 
+* [manual.to](https://manual.to) HB
   * sales & dev in belgium and UK
   * this is a neat company
 * LiLo - in Leuven.  don't know much about them
 * [myfood mykingdom](myfoodmykingdom.com) - no more info than that
 * mic mac miniscule - that's all i know
-* covevent - node.js, angular, ionic
+* covevent - node.js, angular, ionic HB
 * elimity - that's all i know
 * survey anyplace - that's all i know
 * daltix - ghent, lisbon 

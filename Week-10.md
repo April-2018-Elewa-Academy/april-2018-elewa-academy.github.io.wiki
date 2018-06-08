@@ -27,5 +27,6 @@ __Thursday:__
 
 __Friday:__
 * [cooool cloosures](https://gist.github.com/colevandersWands/5162bd0ed78d7ba411e8b217e94fe0ad)
+* [add(2, 5); add(2)(5);](https://goo.gl/X15UyX)
 
 __Weekend:__

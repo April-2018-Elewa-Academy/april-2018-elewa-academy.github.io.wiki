@@ -9,8 +9,8 @@ ___
 
 HB: heard back from the company. 
 
-
 companies asking about you:
+* Evy zhyk.??? HB
 * [flopstarter](http://flopstarter.com)
 * [manual.to](https://manual.to) HB
   * sales & dev in belgium and UK

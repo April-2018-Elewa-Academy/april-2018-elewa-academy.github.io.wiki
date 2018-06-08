@@ -17,7 +17,6 @@ companies asking about you:
   * this is a neat company
 * LiLo - in Leuven.  don't know much about them
 * [myfood mykingdom](myfoodmykingdom.com) - no more info than that
-* mic mac miniscule - that's all i know
 * covevent - node.js, angular, ionic HB
 * elimity - that's all i know
 * survey anyplace - that's all i know
@@ -37,7 +36,6 @@ companies asking about you:
 * [overture.ai](www.overture.ai) - an AI platform
 * [trooper.be](https://www.trooper.be)
 * LiLo - translation startup.  no web presence but i can put you in touch with the guy
-* Macty.eu - AI for fashion e-commerce
 * ------------------------ more ----------------------------
 * https://www.sleepability.be
 * cpark

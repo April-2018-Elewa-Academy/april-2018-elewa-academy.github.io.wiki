@@ -39,7 +39,6 @@ companies asking about you:
 * LiLo - translation startup.  no web presence but i can put you in touch with the guy
 * Macty.eu - AI for fashion e-commerce
 * ------------------------ more ----------------------------
-* https://cparkapp.com
 * https://www.sleepability.be
 
 
